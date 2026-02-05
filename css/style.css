@@ -1,0 +1,64 @@
+
+body
+{
+	margin: 0px;
+	padding: 0px;
+	background-color: lightblue;
+}
+
+h1 {
+  font-size: 72px;
+  color: navy;  
+}
+
+h2 {
+  font-size: 60px;
+  color: navy;
+
+}
+
+p {
+	font-size: 18px;
+	color: navy;
+}
+
+@media screen and (max-width: 1024px) {
+	h1 {
+		font-size: 54px;
+		color: navy;
+	}
+	h2{
+		font-size: 40px;
+	}
+}
+@media screen and (max-width: 768px) {
+	h1 {
+		font-size: 36px;
+		color: navy;
+	}
+	h2{
+		font-size: 30px;
+	}
+} 
+@media screen and (max-width: 600px) {
+	h1 {
+		font-size: 24px;
+	}
+	h2{
+		font-size: 18px;
+	}
+}
+@media screen and (max-width: 480px) {
+	h1{
+		font-size: 18px;
+	}
+	h2{
+		font-size: 15px;
+	}
+}
+@media screen and (max-width: 320px) {
+	p{
+		font-size: 12px;
+		color: navy;
+	}
+}
